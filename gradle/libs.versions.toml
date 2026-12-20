@@ -1,7 +1,7 @@
 [versions]
 java = "25"
 springBoot = "4.2.1"
-springCloud = "2025.1.4"
+springCloud = "2025.1.6"
 springModulith = "2.1.2"
 spotless = "8.10.4"
 checkstyle = "12.3.1"
