@@ -2,7 +2,7 @@
 java = "25"
 springBoot = "4.1.2"
 springCloud = "2025.1.4"
-springModulith = "2.1.2"
+springModulith = "2.2.0"
 spotless = "8.10.4"
 checkstyle = "12.3.1"
 googleJavaFormat = "1.32.0"
